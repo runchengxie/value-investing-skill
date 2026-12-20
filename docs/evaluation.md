@@ -2,7 +2,7 @@
 
 [简体中文](evaluation.zh-CN.md) · [Home](../README.md)
 
-On 2026-12-20 two independent assistant sessions each answered the same three short questions once, one using the original instructions and one using the revision. Both received the figures and could consult the filings. Both matched all six fields below. This small, non-blind pilot tests interpretation with supplied inputs. It tells us little about document retrieval, ten-year reviews, other markets or consistency across runs.
+On 2026-12-20 two independent assistant sessions each answered the same three short questions once, one using the original instructions and one using the revision a210af0. Both received the figures and could consult the filings. Both matched all six fields below. This small, non-blind pilot tests interpretation with supplied inputs. It tells us little about document retrieval, ten-year reviews, other markets or consistency across runs.
 
 ## Answer key
 

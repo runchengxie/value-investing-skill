@@ -14,7 +14,9 @@
 
 ## 检验回答
 
-[原版 buffett 指令](baseline/buffett.zh-CN.md)和新版在三道历史财报短题上打平。[评测说明](docs/evaluation.zh-CN.md)列出计算过程和局限。使用 Python 3.11 或以上版本运行离线评分程序测试。
+[三未信安案例](docs/swx.zh-CN.md)比较无指令、原版和两次迭代，检验模型能否区分报表增长与剔除并表影响后的增长。
+
+[原版 buffett 指令](baseline/buffett.zh-CN.md)和初版 a210af0 在三道历史财报短题上打平。[评测说明](docs/evaluation.zh-CN.md)列出计算过程和局限。使用 Python 3.11 或以上版本运行离线评分程序测试。
 
 ```sh
 python3 -B -m unittest discover -s evals -v

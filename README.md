@@ -14,7 +14,9 @@ Copy the entire `skills/value-investing` directory into your agent’s skills di
 
 ## Check the answers
 
-The [original buffett instructions](baseline/buffett.zh-CN.md) and the new version tied on three short historical questions. [See the calculations and limitations](docs/evaluation.md) before drawing conclusions about research quality. Run the grader tests offline with Python 3.11+.
+[The 688489 case](docs/swx.md) compares unaided research, the original instructions and two revisions on growth after acquisitions.
+
+The [original buffett instructions](baseline/buffett.zh-CN.md) and version a210af0 tied on three short historical questions. [See the calculations and limitations](docs/evaluation.md) before drawing conclusions about research quality. Run the grader tests offline with Python 3.11+.
 
 ```sh
 python3 -B -m unittest discover -s evals -v

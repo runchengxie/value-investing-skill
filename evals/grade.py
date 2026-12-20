@@ -27,11 +27,11 @@ def expected():
     }
 
 
-def failures(answers):
+def failures(answers, key_values=None):
     if not isinstance(answers, dict):
         return ["expected an object"]
     errors = []
-    for case, fields in expected().items():
+    for case, fields in (expected() if key_values is None else key_values).items():
         row = answers.get(case)
         for key, value in fields.items():
             if (not isinstance(row, dict) or key not in row
