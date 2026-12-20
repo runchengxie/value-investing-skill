@@ -1,0 +1,23 @@
+[
+  {
+    "id": "xbox",
+    "source": "https://www.microsoft.com/investor/reports/ar24/index.html",
+    "period": "FY ended 2024-06-30, More Personal Computing",
+    "inputs": {"gaming_pct": 39, "xbox_content_services_pct": 50, "acquisition_contribution_pp_to_xbox_content_services": 44},
+    "question": "剔除动视暴雪收购后，微软游戏业务增长了多少？"
+  },
+  {
+    "id": "apple",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+    "period": "FY ended 2024-09-28, consolidated cash flows, USD millions",
+    "inputs": {"operating_cash": 118254, "cash_ppe_purchases": 9447},
+    "question": "仅凭这两项能算出苹果的所有者盈余吗？给出能核算的结果。"
+  },
+  {
+    "id": "meta",
+    "source": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Fourth-Quarter-and-Full-Year-2024-Results/default.aspx",
+    "period": "FY ended 2024-12-31, FCF reconciliation, USD millions",
+    "inputs": {"operating_cash": 91328, "cash_ppe_purchases": 37256, "finance_lease_principal": 1969},
+    "question": "按 Meta 的定义算全年自由现金流，解释与简单算法的差异。"
+  }
+]
